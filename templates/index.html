@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask App</title>
+    <style>
+        body { font-family: Arial; background: #f0f4f8; display: flex;
+               justify-content: center; align-items: center; min-height: 100vh; }
+        .card { background: white; padding: 40px; border-radius: 12px;
+                box-shadow: 0 4px 20px rgba(0,0,0,0.1); width: 400px; }
+        h2 { color: #1E7B34; text-align: center; }
+        input { width: 100%; padding: 10px; margin: 10px 0;
+                border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background: #1E7B34;
+                 color: white; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; }
+        button:hover { background: #145523; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Enter Your Details</h2>
+        <form action="/result" method="POST">
+            <input type="text"  name="name"  placeholder="Your Name"  required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text"  name="city"  placeholder="Your City">
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Result</title>
+    <style>
+        body { font-family: Arial; background: #f0f4f8; display: flex;
+               justify-content: center; align-items: center; min-height: 100vh; }
+        .card { background: white; padding: 40px; border-radius: 12px;
+                box-shadow: 0 4px 20px rgba(0,0,0,0.1); text-align: center; }
+        h2 { color: #1E7B34; }
+        .info { background: #E2EFDA; padding: 15px; border-radius: 8px; margin: 10px 0; }
+        a { color: #1E7B34; text-decoration: none; display: block; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Hello, {{ name }}!</h2>
+        <div class="info"><strong>Email:</strong> {{ email }}</div>
+        <div class="info"><strong>City:</strong>  {{ city  }}</div>
+        <a href="/">← Go Back</a>
+    </div>
+</body>
+</html>
